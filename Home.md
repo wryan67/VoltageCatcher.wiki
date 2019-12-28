@@ -16,10 +16,8 @@ have WiringPi installed before you can succesfully compile this library.
 ## Download
 Use git to download the software from github.com:
 
-    $ cd projects   { or wherever you put downloads }
+    $ cd ~/projects { or wherever you keep downloads }
     $ git clone https://github.com/wryan67/VoltageCatcher.git
-    $ cd VoltageCatcher/vc/VoltageCatcher/src
-
 
 ## Install
 
@@ -27,8 +25,8 @@ To compile Voltage Catcher, navigate into the src folder and use the make utilit
 and install Voltage Catcher.  Sudo is required for the install command in order to place the 
 final "vc" executable into /usr/local/bin.  
 
-    $ cd [project folder]
-    $ cd VoltageCatcher/vc/VoltageCatcher/src
+    $ cd ~/projects { or wherever you keep downloads }
+    $ cd VoltageCatcher/src
     $ make
     $ sudo make install
 
