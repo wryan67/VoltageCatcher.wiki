@@ -33,9 +33,9 @@ final "vc" executable into /usr/local/bin.
     $ sudo make install
 
 ## Wiring Diagram
-
-   ![ST7789](https://github.com/wryan67/VoltageCatcher/blob/master/readme/WiringDiagram.thumbnail.png?raw=true "ST7789 @ 240×320")
-
+<div>
+    <img src="https://github.com/wryan67/VoltageCatcher/blob/master/readme/WiringDiagram.thumbnail.png" style="margin-left: 20px;"/>
+</div>
 
 ## Usage
 
