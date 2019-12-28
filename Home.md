@@ -33,9 +33,7 @@ final "vc" executable into /usr/local/bin.
     $ sudo make install
 
 ## Wiring Diagram
-<div>
-    <img src="https://github.com/wryan67/VoltageCatcher/blob/master/readme/WiringDiagram.thumbnail.png" style="margin-left: 20px;"/>
-</div>
+![Wiring Diagram](https://github.com/wryan67/VoltageCatcher/blob/master/readme/WiringDiagram.thumbnail.png)
 
 ## Usage
 
