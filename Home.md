@@ -10,7 +10,7 @@ On your Raspberry Pi, please use the raspi-config program to enable the SPI inte
 ## Prerequisites
 
 Voltage Catcher is based on [WiringPi](http://wiringpi.com/), so, you'll need make sure you 
-have WiringPi installed before you can succesfully compile this library.  
+have WiringPi installed before you can successfully compile this library.  
 
 
 ## Download
