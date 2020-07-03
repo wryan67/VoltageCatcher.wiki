@@ -34,6 +34,11 @@ final "vc" executable into /usr/local/bin.
     $ make
     $ sudo make install
 
+## Circuit Diagram
+
+![Circuit Diagram](https://raw.githubusercontent.com/wryan67/VoltageCatcher/master/readme/circuit%20diagram.png)
+
+
 ## Wiring Diagram
 ![Wiring Diagram](https://github.com/wryan67/VoltageCatcher/blob/master/readme/WiringDiagram.thumbnail.png)
 
